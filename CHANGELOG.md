@@ -5,6 +5,52 @@ All notable changes to PlaceOS are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [PlaceOS Platform Versioning](https://github.com/PlaceOS/PlaceOS/blob/release/README.md#platform-versioning).
 
+## 2.2612.2
+
+### Fixed
+
+- Interfaces/Backoffice [**drivers**]: Show waiting for unknown device state, and translate module states
+- Interfaces/Backoffice [**backoffice**]: Update alert level labels
+- Interfaces/Backoffice [**api**]: Accept responses from older servers without new fields
+- Interfaces/Backoffice [**auth**]: A server without the groups api does not block sign in
+- Interfaces/Templates [**bookings**]: Keep the selected desk when a booking save fails
+- Interfaces/Templates [**signage-manager**]: Report displays whose playlists cannot play
+- Interfaces/Templates [**signage-manager**]: Expire play once schedules after they play
+- Interfaces/Templates [**signage-manager**]: Keep display online status up to date
+- Interfaces/Templates [**signage-manager**]: Keep other users' playlist items when reordering
+- Interfaces/Templates [**signage-manager**]: Handle a partial bulk item schedule save
+- Interfaces/Templates [**signage-manager**]: Count masonry gaps and allow tag hover on cards
+- Interfaces/Templates [**concierge**]: Keep the room bookings list up to date
+- Interfaces/Templates [**signage-manager**]: Match the player for schedules without a mask
+- Interfaces/Templates [**concierge,signage-manager**]: Clear weekday series on a weekend and keep folder media details
+
+### Added
+
+- Interfaces/Templates [**concierge**]: List parking bookings by region
+- Interfaces/Templates [**signage-manager**]: Load tag folders from the server
+- Interfaces/Templates [**signage-manager**]: Add media to the grid as the user scrolls
+- Interfaces/Templates [**signage-manager**]: Report offline displays and playlists that end soon
+- Interfaces/Templates [**concierge**]: Download survey responses as csv
+- Interfaces/Templates [**signage-manager**]: Pick a schedule date and show takeover gaps
+- Interfaces/Templates [**concierge**]: Add locker reject all and tidy release all
+- Interfaces/Templates [**signage-manager**]: Add a masonry view to the media library
+- Interfaces/Templates [**signage-manager**]: List playlists awaiting review in the report
+- Interfaces/Templates [**signage-manager**]: Report playlists that never played
+- Interfaces/Templates [**concierge**]: Approve all shown room booking requests
+- Interfaces/Templates [**concierge**]: Convert a level map to 3d from map management
+- Interfaces/Templates [**components**]: Switch level maps between 2d and 3d
+- Interfaces/Templates [**map-3d**]: Quieter 3d maps with lower heights and clearer status colours
+- Interfaces/Templates [**map-3d**]: Debug overlay for 3d maps (ctrl+alt+shift+g)
+- Interfaces/Templates [**map-3d**]: Animate the switch between the 2d and 3d map
+- Interfaces/Templates [**concierge**]: Setting to turn off converting maps to 3d
+- Interfaces/Templates [**explore**]: 3d map switch on the map and visitor kiosks
+- Libraries/Models [**migration**]: Add bookings list order indexes for cursor paging ([#344](https://github.com/PlaceOS/placeos-models/pull/344))
+- Libraries/Models [**systems**]: Add name lables to camera feeds
+- Services/Auth.cr: Add tenant and authentication context to request logs
+- Services/RestAPI [**systems**]: Expose camera feeds and authenticated snapshots
+- Services/RestAPI [**uploads**]: Expose images to mcp clients
+- Services/StaffAPI [**bookings**]: Cursor pagination and page-only guest join for index ([#399](https://github.com/PlaceOS/staff-api/pull/399))
+
 ## 2.2611.10
 
 ### Fixed
