@@ -9,30 +9,7 @@ and this project adheres to [PlaceOS Platform Versioning](https://github.com/Pla
 
 ### Fixed
 
-- Interfaces/Templates [**workplace**]: Search palette keeps text typed before it is ready
-- Interfaces/Templates [**visitor-kiosk**]: Buttons have a touch target of at least 44px
-- Interfaces/Templates [**signage-manager**]: Show loading while the playlist media waits
-- Interfaces/Templates [**concierge**]: Points page reads the path, and desk rows have unique keys
-- Interfaces/Templates [**control**]: Show a message when a command fails
-- Interfaces/Templates [**components**]: Escape closes a menu in a dialog, and tooltips do not block clicks
-- Interfaces/Templates [**bookings**]: Parking picker no longer shows desks
-- Interfaces/Templates [**explore**]: Wayfinding fixes from council review
-- Interfaces/Templates [**enrolment**]: Cancel missing-link timeout for initial invitation urls
-- Interfaces/Templates [**control**]: Power, volume, mute and join show a message when they fail
-- Interfaces/Templates [**explore**]: Faster route search and a start picker without a pointer
-- Interfaces/Templates [**workplace**]: Hide the booking pill while directions show
-- Interfaces/Templates [**explore**]: Closing directions shows the level of the destination
-
-### Added
-
-- Interfaces/Templates [**explore**]: Step-by-step directions and evacuation routes on maps
-- Interfaces/Templates [**explore**]: Faded routes to further fire exits in evacuations
-- Interfaces/Templates [**workplace**]: Booking pill gives directions when wayfinding is on
-
-### Changed
-
-- Swagger/RestAPI: Update for placeos-2.2612.2
-- Swagger/StaffAPI: Update for placeos-2.2612.2
+- spider-gazelle/dns ([#6](https://github.com/spider-gazelle/dns/pull/6)): fix resolver selection
 
 ## 2.2612.2
 
