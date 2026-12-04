@@ -9,47 +9,7 @@ and this project adheres to [PlaceOS Platform Versioning](https://github.com/Pla
 
 ### Fixed
 
-- Interfaces/Templates: Keep mock rooms and hide asset groups of hidden categories
-- Interfaces/Templates [**assets**]: Read all pages of asset categories
-- Interfaces/Templates: Send include_parent_bookings and read all group zones of a display
-- Interfaces/Templates: Keep the full event system with ts-client 7.0.0-next.5
-- Interfaces/Templates: Compare ignored booking ids as strings
-- Interfaces/Templates [**signage-manager**]: Stop the zone lookup of a display that is replaced
-- Interfaces/Templates [**catering**]: Keep the stored fields of the catering settings and rules
-- Interfaces/Templates [**events**]: Read the clash rows that staff api sends for events
-- Interfaces/Templates [**common**]: Keep auth, settings and logs safe with ts-client 7
-- Interfaces/Templates: Update @placeos/ts-client to 7.0.0-next.6
-- Interfaces/Templates [**outlook-addin**]: Stop single sign-on when the sign-in dialog opens
-- Interfaces/Templates [**public**]: Forget a remembered guest that another tab forgets
-- Interfaces/Templates [**public**]: Ask for guest details when another tab forgets the guest
-- Interfaces/Templates: Default metadata that a building does not have
-- Interfaces/Templates [**common**]: Stop the zones load loop on an invalid response
-- Interfaces/Templates [**events**]: Booking rules use the groups of the engine user
-- Interfaces/Templates [**workplace**]: Group events find the system by calendar
-- Interfaces/Templates [**concierge**]: Parse json string metadata, and survey pages can be null
-- Interfaces/Templates [**signage-manager**]: Content report counts a playlist with no enabled value as enabled
-- Interfaces/Templates [**stagehand**]: Layouts for phones and foldables, and clearer page states
-- Interfaces/Templates [**components**]: Native apps link to the server and show clear notes
-- Interfaces/Templates [**stagehand**]: Dashboard forms and actions fit a folded phone
-- Interfaces/Templates [**components**]: Full screen pages show a title bar and a loading state
-- Interfaces/Templates [**stagehand**]: Native live alerts, room links and phone layouts from review
-- Interfaces/Templates [**components**]: Full screen title bar keeps a reload button
-- Interfaces/Templates [**api**]: Accept responses from older servers without new fields
-
-### Added
-
-- Interfaces/Templates: Migrate to @placeos/ts-client 7
-- Interfaces/Templates [**common**]: Load @angular/forms only with the form fields
-- Interfaces/Templates [**payments**]: Keep the payments service out of the initial bundle
-- Interfaces/Templates [**stagehand**]: Build stagehand as a native ios and android app
-- Interfaces/Templates [**stagehand**]: Scan a room qr code and open room pages in the app
-- Interfaces/Templates [**control**]: Mic and accessory popups use up to 3 columns
-
-### Changed
-
-- Interfaces/Templates [**bookings**]: Remove the unused update method argument
-- Swagger/RestAPI: Update for placeos-2.2612.3
-- Swagger/StaffAPI: Update for placeos-2.2612.3
+- spider-gazelle/dns ([#7](https://github.com/spider-gazelle/dns/pull/6)): handle DNS server without cookie support properly
 
 ## 2.2612.3
 
