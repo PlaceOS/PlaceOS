@@ -5,6 +5,41 @@ All notable changes to PlaceOS are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [PlaceOS Platform Versioning](https://github.com/PlaceOS/PlaceOS/blob/release/README.md#platform-versioning).
 
+## 2.2612.5
+
+### Added
+
+- Clients/Typescript [**signage**]: Add video wall layouts and display sync ([#45](https://github.com/PlaceOS/typescript/pull/45))
+- Interfaces/Templates [**wayfinding**]: Routes between buildings along walkways
+- Interfaces/Templates [**signage-manager**]: Video wall layouts and display positions
+- Interfaces/Templates [**stagehand**]: Named camera feeds in the camera viewer ([#816](https://github.com/PlaceOS/templates/pull/816))
+- Interfaces/Templates [**concierge**]: Load parking bays per level, not per booking ([#819](https://github.com/PlaceOS/templates/pull/819))
+- Interfaces/Templates [**control**]: Video wall page to put any source on any wall window ([#815](https://github.com/PlaceOS/templates/pull/815))
+- Libraries/Models: Add tenancy ownership, grants and reconciliation audit
+- Libraries/Models [**signage**]: Add video wall layouts and display sync
+- Services/RestAPI [**signage**]: Video wall playback sync support
+- Services/RestAPI [**zones**]: Filter the zone list by video wall configuration
+- Services/RestAPI [**build_monitor**]: Expose as an mcp toolbox
+- Services/RestAPI [**device_proxy**]: Add proxy support
+- Services/RestAPI [**systems**]: Fetch camera feeds on device proxy routes in process
+- Services/StaffAPI [**calendars**]: Support azure b2b guest accounts ([#400](https://github.com/PlaceOS/staff-api/pull/400))
+
+### Fixed
+
+- Interfaces/Backoffice [**drivers**]: Hide the driver form when the commit details fail to load
+- Interfaces/Backoffice: Links show the item name in place of its id ([#362](https://github.com/PlaceOS/backoffice/pull/362))
+- Interfaces/Templates [**wayfinding**]: Join paths in areas cut by tile edges, skip far walkways
+- Interfaces/Templates [**signage-manager**]: Templates with no layouts or groups no longer break the list
+- Interfaces/Templates [**common**]: A slow login page no longer reloads the app mid-sign-in
+- Interfaces/Templates [**signage-manager**]: Show which zones and displays are video walls ([#813](https://github.com/PlaceOS/templates/pull/813))
+- Interfaces/Templates [**signage-manager**]: Expired media shows as expired on playlists ([#814](https://github.com/PlaceOS/templates/pull/814))
+- Interfaces/Templates [**common**]: A failed sign in no longer reports a user load timeout ([#817](https://github.com/PlaceOS/templates/pull/817))
+- Services/Build_service: Serialize shards installs on the shared cache
+- Services/Build_service: Reject builds for disallowed or unreachable repositories
+- Services/RestAPI [**camera_snapshot**]: Accept any /proxy* device proxy path
+- Services/RestAPI [**scopes**]: Require write scope on mutating routes that skipped it ([#473](https://github.com/PlaceOS/rest-api/pull/473))
+- Services/StaffAPI [**staff**]: Return a b2b guest's own calendar ids as their home email ([#401](https://github.com/PlaceOS/staff-api/pull/401))
+
 ## 2.2612.4
 
 ### Fixed
