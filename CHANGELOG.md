@@ -5,6 +5,35 @@ All notable changes to PlaceOS are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [PlaceOS Platform Versioning](https://github.com/PlaceOS/PlaceOS/blob/release/README.md#platform-versioning).
 
+## 2.2612.6
+
+### Added
+
+- Clients/Typescript [**device-proxies**]: Add the device proxy routes ([#46](https://github.com/PlaceOS/typescript/pull/46))
+- Interfaces/Backoffice [**admin**]: Device proxies section in manage instance ([#363](https://github.com/PlaceOS/backoffice/pull/363))
+- Interfaces/Templates [**stagehand**]: Alert notifications in the ios and android apps ([#822](https://github.com/PlaceOS/templates/pull/822))
+- Interfaces/Templates [**stagehand**]: Sort alerts, rooms and dashboard columns ([#824](https://github.com/PlaceOS/templates/pull/824))
+- Interfaces/Templates [**concierge**]: Block out parking bays ([#803](https://github.com/PlaceOS/templates/pull/803))
+
+### Fixed
+
+- Interfaces/Backoffice: User search and new items work on elasticsearch backends ([#364](https://github.com/PlaceOS/backoffice/pull/364))
+- Interfaces/Backoffice: Protect unsaved edits and keep record actions within reach ([#365](https://github.com/PlaceOS/backoffice/pull/365))
+- Interfaces/Backoffice: Give the exec results editor the full modal body height ([#366](https://github.com/PlaceOS/backoffice/pull/366))
+- Interfaces/Templates: Product bugs found by the unit test review ([#821](https://github.com/PlaceOS/templates/pull/821))
+- Interfaces/Templates [**mobile**]: Skip the ios export compliance question for each build
+- Interfaces/Templates [**concierge**]: Keep booking dates and drafts across navigation ([#823](https://github.com/PlaceOS/templates/pull/823))
+- Libraries/Models: Encrypt settings and credentials at rest ([#348](https://github.com/PlaceOS/placeos-models/pull/348))
+- Services/Init: Migrate and rotate encrypted settings and credentials ([#110](https://github.com/PlaceOS/init/pull/110))
+- Services/RestAPI: Require authorization for domain lookup by default ([#476](https://github.com/PlaceOS/rest-api/pull/476))
+- Services/StaffAPI [**calendars**]: Support delegated b2b guest calendars via graph /me ([#402](https://github.com/PlaceOS/staff-api/pull/402))
+
+### Changed
+
+- Interfaces/Templates [**components**]: Compact tables that fit the page and keep actions in view ([#800](https://github.com/PlaceOS/templates/pull/800))
+- Swagger/RestAPI: Update for placeos-2.2612.5
+- Swagger/StaffAPI: Update for placeos-2.2612.5
+
 ## 2.2612.5
 
 ### Added
