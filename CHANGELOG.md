@@ -20,13 +20,7 @@ and this project adheres to [PlaceOS Platform Versioning](https://github.com/Pla
 
 ### Added
 
-- Interfaces/Templates [**control**]: One control for microphones that have the same name
 - Libraries/Models [**authentication**]: Add public views without credentials ([#349](https://github.com/PlaceOS/placeos-models/pull/349))
-
-### Changed
-
-- Swagger/RestAPI: Update for placeos-2.2612.6
-- Swagger/StaffAPI: Update for placeos-2.2612.6
 
 ## 2.2612.6
 
