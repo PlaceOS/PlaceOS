@@ -5,6 +5,23 @@ All notable changes to PlaceOS are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [PlaceOS Platform Versioning](https://github.com/PlaceOS/PlaceOS/blob/release/README.md#platform-versioning).
 
+## 2.2612.7
+
+### Fixed
+
+- Clients/Typescript: Regenerate the client from the api documents ([#48](https://github.com/PlaceOS/typescript/pull/48))
+- Interfaces/Templates [**common**]: Bind to the module index of a slug when an index is given
+- Libraries/Models [**settings**]: Never hand stored ciphertext to a reader ([#350](https://github.com/PlaceOS/placeos-models/pull/350))
+- Services/RestAPI [**build_monitor**]: Require support access to monitor driver builds
+- Services/RestAPI [**signage**]: Scope video wall sync zones to the system organisation
+- Services/RestAPI [**authentications**]: Stop returning strategy credentials
+- Services/RestAPI [**settings**]: Never return ciphertext, align settings access
+- Services/StaffAPI [**calendars**]: Only retry as a directory account that is the caller's own
+
+### Added
+
+- Libraries/Models [**authentication**]: Add public views without credentials ([#349](https://github.com/PlaceOS/placeos-models/pull/349))
+
 ## 2.2612.6
 
 ### Added
