@@ -7,10 +7,9 @@ and this project adheres to [PlaceOS Platform Versioning](https://github.com/Pla
 
 ## 2.2612.8
 
-### Changed
+### Fixed
 
-- Swagger/RestAPI: Update for placeos-2.2612.7
-- Swagger/StaffAPI: Update for placeos-2.2612.7
+- Add support for NO_PROXY ENV var
 
 ## 2.2612.7
 
