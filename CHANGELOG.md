@@ -9,14 +9,9 @@ and this project adheres to [PlaceOS Platform Versioning](https://github.com/Pla
 
 ### Added
 
-- Interfaces/Templates [**signage-manager**]: Report playlists that need approval but have no request
+- Interfaces/Templates [**signage-manager**]: Report playlists that need approval
 - Interfaces/Templates [**signage-manager**]: Redesign the manage tab
 - Services/StaffAPI [**scopes**]: Add read and write scopes for every controller
-
-### Changed
-
-- Swagger/RestAPI: Update for placeos-2.2612.8
-- Swagger/StaffAPI: Update for placeos-2.2612.8
 
 ## 2.2612.8
 
