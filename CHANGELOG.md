@@ -5,6 +5,14 @@ All notable changes to PlaceOS are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [PlaceOS Platform Versioning](https://github.com/PlaceOS/PlaceOS/blob/release/README.md#platform-versioning).
 
+## 2.2612.9
+
+### Added
+
+- Interfaces/Templates [**signage-manager**]: Report playlists that need approval
+- Interfaces/Templates [**signage-manager**]: Redesign the manage tab
+- Services/StaffAPI [**scopes**]: Add read and write scopes for every controller
+
 ## 2.2612.8
 
 ### Fixed
