@@ -9,17 +9,8 @@ and this project adheres to [PlaceOS Platform Versioning](https://github.com/Pla
 
 ### Fixed
 
-- Interfaces/Backoffice [**users**]: Keep the user form usable when domain access is denied ([#368](https://github.com/PlaceOS/backoffice/pull/368))
-- Interfaces/Backoffice [**monaco**]: Keep cached editors and workers on the same version ([#369](https://github.com/PlaceOS/backoffice/pull/369))
 - Services/FrontendLoader [**logging**]: Redact repository passwords from logs ([#97](https://github.com/PlaceOS/frontend-loader/pull/97))
-- Services/FrontendLoader [**ci**]: Run locked model migrations on postgresql 18 before specs
 - Services/StaffAPI [**bookings**]: Retry concurrent desk creates before sending notifications
-
-### Changed
-
-- Services/FrontendLoader [**loader**]: Isolate retry logic and resolve ameba findings
-- Swagger/RestAPI: Update for placeos-2.2612.9
-- Swagger/StaffAPI: Update for placeos-2.2612.9
 
 ## 2.2612.9
 
