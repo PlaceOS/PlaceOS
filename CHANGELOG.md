@@ -5,6 +5,13 @@ All notable changes to PlaceOS are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [PlaceOS Platform Versioning](https://github.com/PlaceOS/PlaceOS/blob/release/README.md#platform-versioning).
 
+## 2.2612.10
+
+### Fixed
+
+- Services/FrontendLoader [**logging**]: Redact repository passwords from logs ([#97](https://github.com/PlaceOS/frontend-loader/pull/97))
+- Services/StaffAPI [**bookings**]: Retry concurrent desk creates before sending notifications
+
 ## 2.2612.9
 
 ### Added
